@@ -28,8 +28,11 @@
         "isHighlighted": false
       }
     ],
-    "venue": "DiffuLM Workshop at NeurIPS",
-    "year": 2026,
+    "venues": [
+      {"venue": "ICLR", "year": 2027},
+      {"venue": "DiffuLM Workshop at NeurIPS", "year": 2026}
+    ],
+    "year": 2027,
     "description": "We introduce Flow Reasoning Models, which adapt discrete flows into recurrent reasoners that revise interdependent decisions in parallel. Fixed-Point Forcing trains FRMs on states produced by their own inference dynamics, reaching 99.5% on Sudoku-Extreme and matching the next-best method's 98.7% solve rate with 44× fewer inference FLOPs.",
     "imageUrl": "data/images/flow-reasoning-models.png",
     "links": {
