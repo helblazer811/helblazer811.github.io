@@ -1,1 +1,0 @@
-import{k as o,aE as n,aM as c,ad as a}from"./zU-fkrve.js";function u(t){throw new Error("https://svelte.dev/e/lifecycle_outside_component")}function i(t){n===null&&u(),c&&n.l!==null?l(n).m.push(t):o(()=>{const e=a(t);if(typeof e=="function")return e})}function l(t){var e=t.l;return e.u??(e.u={a:[],b:[],m:[]})}export{i as o};
